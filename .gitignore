@@ -80,3 +80,6 @@ Desktop.ini
 # Configurações locais de editores
 .idea/
 .vscode/
+
+# Instruções locais do agente
+Agente.md
