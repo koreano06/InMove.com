@@ -1,24 +1,31 @@
-# Dependências
+# Dependencias do projeto React/Vite (inclui instalacoes em subpastas)
 node_modules/
-.pnp/
-.pnp.*
 
-# Variáveis de ambiente e credenciais locais
+# Saida do Vite e artefatos de build/teste
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+vite.config.*.timestamp-*
+
+# Arquivos locais de ambiente; exemplos sem segredos podem ser versionados
 .env
 .env.*
 !.env.example
 !.env.*.example
 !.env.template
+
+# Configuracao local do npm, que pode conter token de acesso
 .npmrc
 !.npmrc.example
+
+# Credenciais, chaves e certificados locais
 secrets/
 .secrets/
 credentials/
 .aws/
 .ssh/
 .gnupg/
-
-# Chaves, certificados e arquivos de autenticação
 *.pem
 *.key
 *.p12
@@ -34,52 +41,28 @@ id_ed25519.*
 *service-account*.json
 *credentials*.json
 
-# Saídas de build e cobertura
-dist/
-build/
-coverage/
-.output/
-.vercel/
-.netlify/
-.serverless/
-.wrangler/
-
-# Cache e arquivos gerados por ferramentas
-.vite/
-.turbo/
-.cache/
-.parcel-cache/
-.next/
-*.tsbuildinfo
-
-# Logs e arquivos temporários
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-*.tmp
-*.temp
-*.swp
-*.swo
-*~
-
-# Bancos locais e backups
+# Bancos de dados locais e backups
 *.sqlite
 *.sqlite3
 *.db
 *.db-*
 *.bak
 
-# Arquivos do sistema operacional
+# Logs e arquivos temporarios
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Arquivos do sistema operacional e do editor local
 .DS_Store
 Thumbs.db
 Desktop.ini
-
-# Configurações locais de editores
 .idea/
 .vscode/
 
-# Instruções locais do agente
+# Instrucoes locais do agente; mantidas apenas na copia de trabalho
 Agente.md
