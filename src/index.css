@@ -9,14 +9,14 @@
   --font-display: 'Outfit', sans-serif;
 
   /* InMove brand palette */
-  --background: 190 28% 97%;
+  --background: 190 24% 92%;
   --foreground: 200 48% 14%;
   
-  --card: 0 0% 100%;
+  --card: 190 18% 97%;
   --card-foreground: 200 48% 14%;
   --card-border: 190 20% 86%;
   
-  --popover: 0 0% 100%;
+  --popover: 190 18% 97%;
   --popover-foreground: 200 48% 14%;
   
   --primary: 161 83% 35%;
@@ -25,7 +25,7 @@
   --secondary: 196 80% 42%;
   --secondary-foreground: 0 0% 100%;
   
-  --muted: 192 26% 93%;
+  --muted: 192 25% 88%;
   --muted-foreground: 198 18% 38%;
   
   --accent: 168 45% 91%;

@@ -8,7 +8,8 @@ export function Hero() {
       {/* Background Effects */}
       <div className="absolute inset-0 bg-background pointer-events-none -z-10" />
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[600px] bg-primary/20 blur-[120px] rounded-full mix-blend-multiply opacity-70 pointer-events-none -z-10 animate-pulse" />
-      
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 className="text-5xl md:text-7xl font-display font-extrabold text-foreground tracking-tight text-balance max-w-5xl mx-auto leading-tight">
           Sua marca no trajeto certo, com <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">atenção real do passageiro</span>.
         </h1>

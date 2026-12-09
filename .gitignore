@@ -1,1 +1,82 @@
-node_modules
+# Dependências
+node_modules/
+.pnp/
+.pnp.*
+
+# Variáveis de ambiente e credenciais locais
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+.npmrc
+!.npmrc.example
+secrets/
+.secrets/
+credentials/
+.aws/
+.ssh/
+.gnupg/
+
+# Chaves, certificados e arquivos de autenticação
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*service-account*.json
+*credentials*.json
+
+# Saídas de build e cobertura
+dist/
+build/
+coverage/
+.output/
+.vercel/
+.netlify/
+.serverless/
+.wrangler/
+
+# Cache e arquivos gerados por ferramentas
+.vite/
+.turbo/
+.cache/
+.parcel-cache/
+.next/
+*.tsbuildinfo
+
+# Logs e arquivos temporários
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Bancos locais e backups
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.bak
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configurações locais de editores
+.idea/
+.vscode/
